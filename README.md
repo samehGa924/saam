@@ -1,40 +1,40 @@
-# Sameh Gamil
+# Cybersecurity & Computer Science Student
 
-**Computer Science Student | Cybersecurity | Security Automation | AI Security**
+I am a Computer Science student focused on practical cybersecurity, with an interest in security operations, application security, and security automation. I use independent projects and hands-on labs to build and demonstrate technical skills.
 
-I am a computer science student focused on practical cybersecurity, security operations, application security, and secure integrations between AI systems and security tools.
+I am currently looking for **cybersecurity internships and industrial training opportunities**, particularly in SOC analysis, application security, and security engineering.
 
-## Areas of focus
+## Focus areas
 
-- Security Operations Center (SOC) workflows and SIEM analysis
-- Network reconnaissance and authorized security assessment
+- Security Operations Center (SOC) workflows and SIEM investigation
 - Web application security and OWASP testing
-- Python automation and security tooling
-- MCP integrations and AI security boundaries
-- Cryptography, key management, and secure authentication
+- Network reconnaissance in authorized environments
+- Python-based security tooling and automation
+- Secure integrations between AI systems and security tools (MCP)
+- Cryptography, secure authentication, and IoT security
 
-## Selected projects
+## Selected work
 
-| Project | Focus |
+| Project | What it demonstrates |
 | --- | --- |
-| [CyberGhost MCP Adapter](https://github.com/samehGa924/cyberghost-mcp-adapter) | Read-only MCP integration for sanitized Burp Suite HTTP history, with scope enforcement |
-| [SOC Lab — Splunk](https://github.com/samehGa924/soc-lab-splunk) | SIEM searches, authentication monitoring, and incident-triage practice |
-| [QR-checker](https://github.com/samehGa924/QR-checker) | QR-code and URL risk analysis |
-| [OWASP Web Application Security Assessment](https://github.com/samehGa924/owasp-web-application-security-assessment) | Web application security assessment documentation |
-| [Network Reconnaissance Audit](https://github.com/samehGa924/network-reconnaissance-port-scanning-audit) | Authorized network discovery and port-scanning analysis |
-| [Cryptography & Secure Authentication](https://github.com/samehGa924/cryptography-key-management-secure-auth) | Cryptographic concepts and authentication controls |
+| [CyberGhost MCP Adapter](https://github.com/samehGa924/cyberghost-mcp-adapter) | Read-only MCP integration for sanitized Burp Suite HTTP history, with explicit scope enforcement and regression tests |
+| [SOC Lab — Splunk](https://github.com/samehGa924/soc-lab-splunk) | Practice with SPL searches, authentication-event analysis, and incident-triage workflows using synthetic data |
+| [QR-checker](https://github.com/samehGa924/QR-checker) | QR-code and URL risk analysis; heuristic results are not presented as definitive security verdicts |
+| [OWASP Web Application Security Assessment](https://github.com/samehGa924/owasp-web-application-security-assessment) | Academic security assessment documentation |
+| [Network Reconnaissance Audit](https://github.com/samehGa924/network-reconnaissance-port-scanning-audit) | Network discovery and port-scanning analysis in an authorized lab context |
+| [Cryptography & Secure Authentication](https://github.com/samehGa924/cryptography-key-management-secure-auth) | Study and implementation work around cryptographic concepts and authentication controls |
 
-## Tools and technologies
+## Technical toolkit
 
-**Security:** Burp Suite, Splunk, Nmap, Kali Linux, OWASP testing, OSINT  
-**Development:** Python, JavaScript, HTML, CSS  
-**Platforms and concepts:** Git, GitHub, MCP, SSE, pytest, SIEM, IoT
+**Security tools:** Burp Suite, Splunk, Nmap, Kali Linux, MobSF, OWASP testing  
+**Programming:** Python, JavaScript, HTML, CSS  
+**Platforms and workflow:** Git, GitHub, MCP, SSE, pytest, Arduino, NodeMCU
 
-I list tools here as areas I have worked with or studied; individual repositories describe the exact implementation and evidence.
+This list includes tools I have studied or used in projects and labs; it should not be interpreted as a claim of professional-level proficiency in every tool.
 
-## Certifications and learning
+## Training and learning
 
-I continue to build practical skills through cybersecurity courses, SOC training, technical labs, and independent projects. Please refer to my professional profile and individual repositories for verified credentials and project details.
+I have completed cybersecurity learning and training through Cisco, Google, Microsoft, and IBM SkillsBuild. Individual credentials should be verified through their certificates rather than inferred from this profile.
 
 ## Languages
 
@@ -44,8 +44,9 @@ I continue to build practical skills through cybersecurity courses, SOC training
 ## Contact
 
 - GitHub: [@samehGa924](https://github.com/samehGa924)
-- LinkedIn: Add your preferred LinkedIn profile URL here.
+
+I welcome opportunities to learn from experienced security teams and contribute to practical defensive-security work.
 
 ---
 
-*This profile highlights learning projects and practical work. Project scope, limitations, and evidence are documented in the linked repositories.*
+*The repositories linked above are a mix of independent projects, academic work, and training labs. Each project README should explain its scope, evidence, setup, and limitations.*
